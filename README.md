@@ -6,8 +6,6 @@ Hello, I am Matheus.
 
 I began programming 9 years ago and started my studies in Computer Science at the Federal University of Viçosa (2018-2022). I graduated with a Master’s degree in Computer Science from the Federal University of Uberlândia (2022-2024). My software development career spans over 8 years.
 
-I have worked with clients globally, and I am involved in development at [Vigil Global](https://vigil.global/), a consulting and software company based in London.
-
 You can reach me through:
 
 - [LinkedIn](https://br.linkedin.com/in/matheus-silva-ml)
